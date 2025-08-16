@@ -1,1 +1,2 @@
-file was created directly on GitHub
+This is test command with echo
+This is second test command with echo
